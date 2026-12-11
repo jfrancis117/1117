@@ -1,0 +1,11 @@
+﻿MI CHATBOT - carpeta inicial del taller
+
+Los archivos .py están vacíos a propósito: los vas a escribir en el taller.
+
+Antes de empezar:
+ 1. Instala Python 3.10 a 3.13 (python.org/downloads). En Windows marca "Add python.exe to PATH".
+ 2. Instala Ollama (ollama.com/download) y ábrelo.
+ 3. En PowerShell o Terminal:
+      ollama pull qwen3.5:4b
+      ollama pull bge-m3
+ 4. Descomprime esta carpeta en tu Escritorio.
